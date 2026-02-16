@@ -1,0 +1,191 @@
+.main-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle,rgba(233, 47, 140, 0.76) 0%, rgb(158, 179, 247) 100%);
+}
+.chat-container{
+  color: black;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.chatbox-title{
+  font-size: 50px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  font-family: poppins, sans-serif;
+  margin: auto;
+  text-align: center;
+  text-shadow: blue 1px 1px 2px;
+  margin-bottom: 20px;
+}
+.chatbox-title:hover{
+  color: rgb(177, 0, 121);
+  text-shadow: rgb(255, 255, 255) 1px 1px 2px;
+}
+
+.button-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  gap: 10px;
+}
+.text-area{
+  background-color: rgb(42, 41, 41);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  color: white;
+}
+
+#input-text-area:hover{
+  background: rgb(51, 50, 50);
+}
+
+#output-text-area{
+  background: rgb(30, 30, 50);
+}
+
+#output-text-area:hover{
+  background: rgb(36, 36, 60);
+}
+
+.button{
+  padding: 10px;
+  background: linear-gradient(to bottom, #153f6f, #3f156c);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 220px;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 10px;
+}
+.button:hover{
+  background: linear-gradient(to bottom, #a367e4, #478ddd);
+  color: black;
+}
+
+.options-dropdown{
+  padding: 10px;
+  background: linear-gradient(to bottom, #153f6f, #3f156c);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  height: 36px;
+  width: 200px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.options-dropdown:hover{
+  background: linear-gradient(to bottom, #a367e4, #478ddd);
+  color: black;
+}
+
+.file-list-container{
+  background-color: rgb(38, 37, 37);
+  height: 150px;
+  border-radius: 20px;
+  padding: 10px;
+  color: rgb(0, 0, 0);
+}
+
+.file-upload-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  background: linear-gradient(to bottom, #153f6f, #3f156c);
+  border-radius: 5px;
+}
+
+.file-upload-label {
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  padding: 2px;
+  margin: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.file-upload-label:hover {
+  background: #b4afef;
+  color: black;
+}
+
+.file-upload-wrapper:hover{
+  background: linear-gradient(to bottom, #a367e4, #478ddd);
+}
+
+.file-input {
+  display: none;
+}
+
+
+.file-list-container {
+  margin: 10px 0px;
+  width: 695px;
+}
+
+.file-list-title {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: white;
+}
+
+.file-list-scroll {
+  height: 80px;
+  width: 650px;
+  overflow-y: auto;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fafafa;
+}
+
+.file-item {
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.file-item:hover {
+  background: #eef2ff;
+}
+
+.file-list-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.file-list-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.file-list-scroll::-webkit-scrollbar-thumb {
+  background: #a5b4fc;
+  border-radius: 10px;
+}
+
+.file-list-scroll::-webkit-scrollbar-thumb:hover {
+  background: #818cf8;
+}
